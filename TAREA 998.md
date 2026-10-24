@@ -410,28 +410,32 @@ Estos conocimientos me ayudaron a comprender mejor cómo funciona un sistema ope
 
 # Evidencias
 
-A continuación se muestran las capturas de pantalla de las tareas realizadas.
+Todos los archivos de las tareas están en este mismo repositorio.
 
 ### Bandit (OverTheWire)
 
-![Captura de Bandit](imagenes/bandit.png)
+Registro de los niveles resueltos: [bandit.txt](bandit.txt)
 
 ### Menú en bash
 
-![Captura del menú en bash](imagenes/menu.png)
+* Script: [menu.sh](menu.sh)
+* Carpeta con el proyecto: [Menu](Menu/)
 
 ### Scripts de shell_linux.pdf
 
-![Captura de los scripts](imagenes/scripts.png)
+Los 18 scripts están en la carpeta [SCRIPTS](SCRIPTS/).
+
+### Investigación de la unidad 1
+
+Documento: [Investigación](Investigaci%C3%B3n.md)
 
 ### TryHackMe - Linux Fundamentals
 
-![Captura de Linux Fundamentals](imagenes/thm-linux.png)
+![Linux Fundamentals completado](TryHackme-Linux.jpg)
 
 ### TryHackMe - Windows Fundamentals
 
-![Captura de Windows Fundamentals](imagenes/thm-windows.png)
-
+![Windows Fundamentals completado](TryHackme-Windows.jpg)
 ---
 
 # Criterios de Evaluación
