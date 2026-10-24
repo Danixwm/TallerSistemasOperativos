@@ -1,9 +1,16 @@
 # `Bitácora de Clase / Jose Daniel`
 
+![Materia](https://img.shields.io/badge/Materia-Sistemas%20Operativos-blue)
+![Linux](https://img.shields.io/badge/Linux-Terminal-black?logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-Scripts-green?logo=gnubash&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-Completado-red?logo=tryhackme&logoColor=white)
 
 > **Materia:** Sistemas Operativos
 > **Alumno:** Jose Daniel
 > **Tema principal:** Sistemas Operativos y Linux
+
+> [!NOTE]
+> Esta bitácora reúne los temas de las clases y las tareas de práctica realizadas en la materia.
 
 ---
 
@@ -12,8 +19,10 @@
 * [Clase 1 - Sistemas Operativos](#clase-1---sistemas-operativos)
 * [Clase 2 - Linux y la Terminal](#clase-2---linux-y-la-terminal)
 * [Clase 3 - Comandos de Linux](#clase-3---comandos-de-linux)
+* [Tareas Realizadas](#tareas-realizadas)
 * [Comandos Aprendidos](#comandos-aprendidos)
 * [Conceptos Importantes](#conceptos-importantes)
+* [Glosario](#glosario)
 * [Windows vs Linux](#windows-vs-linux)
 * [Actividades Realizadas](#actividades-realizadas)
 * [Dificultades](#dificultades)
@@ -107,6 +116,180 @@ Aprendí que los comandos permiten realizar diferentes acciones de manera rápid
 
 También aprendí que es importante escribir correctamente los comandos porque un pequeño error puede hacer que no funcionen.
 
+> [!TIP]
+> Si no recuerdas qué hace un comando, usa `man comando` para ver su manual.
+
+---
+
+# Tareas Realizadas
+
+Además de las clases, realicé diferentes tareas para practicar **Linux, la terminal y los scripts en bash**.
+
+### Progreso de tareas
+
+- [x] Tarea #996 - Ejercicios de Bandit en OverTheWire (entrega 09/10)
+- [x] Tarea #993 - Menú en bash (entrega 16/10)
+- [x] Tarea #992 - 18 bash scripts de `shell_linux.pdf` (entrega 16/10)
+- [x] Tarea #990 - Investigación de la unidad 1 (entrega 16/10)
+- [x] Tarea #989 - Módulo Linux Fundamentals de TryHackMe (entrega 23/10)
+- [x] Tarea #988 - Módulo Windows Fundamentals de TryHackMe (entrega 23/10)
+- [x] Tarea #991 - Compartir una noticia (tarea diaria)
+
+---
+
+## Tarea #996 - Ejercicios de Bandit (OverTheWire)
+
+Me conecté por **SSH** al servidor de Bandit y fui resolviendo los niveles uno por uno, usando la contraseña de cada nivel para entrar al siguiente.
+
+### Temas vistos
+
+* SSH
+* Búsqueda de archivos
+* Permisos
+* Redirecciones
+* Codificación de datos
+
+### Lo que aprendí
+
+Aprendí a combinar comandos para encontrar información oculta dentro del sistema. También reforcé el uso de la terminal.
+
+<details>
+<summary>Ver los comandos que usé en Bandit</summary>
+
+```bash
+ls
+cat
+find
+grep
+sort
+uniq
+strings
+base64
+```
+
+</details>
+
+---
+
+## Tarea #993 - Menú en bash
+
+Desarrollé un script en bash con un **menú interactivo** que muestra varias opciones al usuario.
+
+### Temas vistos
+
+* Scripts en bash
+* Condicional `case`
+* Ciclo `while`
+* Entrada de datos con `read`
+* Permisos de ejecución
+
+### Lo que aprendí
+
+Aprendí a crear un programa que se repite hasta que el usuario elige salir. También aprendí a validar opciones incorrectas para que el script no falle.
+
+<details>
+<summary>Ver ejemplo del código del menú</summary>
+
+```bash
+#!/bin/bash
+while true; do
+  echo "1) Opción uno"
+  echo "2) Opción dos"
+  echo "3) Salir"
+  read -p "Elige una opción: " op
+  case $op in
+    1) echo "Elegiste la opción uno";;
+    2) echo "Elegiste la opción dos";;
+    3) exit 0;;
+    *) echo "Opción inválida";;
+  esac
+done
+```
+
+</details>
+
+Para ejecutarlo:
+
+```bash
+chmod +x menu.sh
+./menu.sh
+```
+
+---
+
+## Tarea #992 - 18 bash scripts de shell_linux.pdf
+
+Realicé los **18 scripts** del PDF y probé cada uno en la terminal.
+
+### Temas vistos
+
+* Variables
+* Condicionales (`if`)
+* Ciclos (`for`, `while`)
+* Argumentos
+* Operaciones aritméticas
+* Manejo de archivos
+
+### Lo que aprendí
+
+Aprendí que un error pequeño de sintaxis puede hacer que el script no funcione, por lo que es importante revisar bien el código.
+
+---
+
+## Tarea #990 - Investigación de la unidad 1
+
+Investigué los temas de la **unidad 1** en fuentes confiables y documentación oficial.
+
+### Lo que aprendí
+
+Aprendí a organizar la información con mis propias palabras, destacar los conceptos principales y agregar las referencias consultadas.
+
+---
+
+## Tarea #989 - Módulo Linux Fundamentals (TryHackMe)
+
+Completé las salas del módulo usando la máquina virtual de TryHackMe desde el navegador.
+
+### Temas vistos
+
+* Navegación por el sistema de archivos
+* Comandos esenciales
+* Edición de archivos
+* Procesos
+* Permisos
+* Tareas automatizadas
+
+### Lo que aprendí
+
+Aprendí a practicar los comandos de Linux en un entorno real y a responder las preguntas de cada sala.
+
+---
+
+## Tarea #988 - Módulo Windows Fundamentals (TryHackMe)
+
+Realicé las salas del módulo para conocer mejor el sistema operativo **Windows**.
+
+### Temas vistos
+
+* Estructura del sistema
+* Usuarios y permisos
+* Administrador de tareas
+* Registro de Windows
+* Herramientas administrativas
+* Medidas de seguridad integradas
+
+### Lo que aprendí
+
+Aprendí cómo funciona Windows por dentro y pude compararlo con Linux, lo que se relaciona con la sección de **Windows vs Linux**.
+
+---
+
+## Tarea #991 - Compartir una noticia (diaria)
+
+Esta es una tarea diaria que cuenta como **participación**.
+
+Cada día busqué una noticia relacionada con tecnología, ciberseguridad o Linux, la leí y compartí el enlace con un breve comentario sobre por qué me pareció relevante.
+
 ---
 
 # Comandos Aprendidos
@@ -123,6 +306,9 @@ También aprendí que es importante escribir correctamente los comandos porque u
 | `cp`    | Copia archivos o directorios         |
 | `mv`    | Mueve o cambia el nombre de archivos |
 | `cat`   | Muestra el contenido de un archivo   |
+
+> [!WARNING]
+> El comando `rm` elimina archivos de forma permanente, sin enviarlos a una papelera. Úsalo con cuidado.
 
 ---
 
@@ -147,6 +333,18 @@ Es una interfaz que permite comunicarse con el sistema operativo mediante comand
 ### Directorio
 
 Es una carpeta utilizada para organizar archivos y otros directorios.
+
+---
+
+# Glosario
+
+| Término | Significado                                                              |
+| ------- | ------------------------------------------------------------------------ |
+| Kernel  | Núcleo del sistema operativo, comunica el software con el hardware       |
+| Script  | Archivo con una lista de comandos que se ejecutan automáticamente        |
+| Bash    | Intérprete de comandos más usado en Linux                                |
+| SSH     | Protocolo para conectarse de forma segura a otra computadora             |
+| Permisos| Reglas que indican quién puede leer, escribir o ejecutar un archivo      |
 
 ---
 
@@ -176,6 +374,9 @@ Durante las clases realizamos diferentes actividades relacionadas con los sistem
 * Creación y manejo de archivos.
 * Comparación entre Windows y Linux.
 * Práctica de comandos básicos.
+* Resolución de niveles de Bandit en OverTheWire.
+* Creación de un menú y de scripts en bash.
+* Realización de los módulos Linux Fundamentals y Windows Fundamentals de TryHackMe.
 
 ---
 
@@ -184,6 +385,8 @@ Durante las clases realizamos diferentes actividades relacionadas con los sistem
 Al principio puede resultar complicado recordar todos los comandos y su función.
 
 Una de las principales dificultades fue acostumbrarme a utilizar la terminal en lugar de realizar las acciones mediante una interfaz gráfica.
+
+También fue difícil depurar los errores de sintaxis al hacer los scripts en bash y avanzar en los niveles de Bandit.
 
 Sin embargo, con la práctica los comandos se vuelven más fáciles de recordar y utilizar.
 
@@ -205,6 +408,32 @@ Estos conocimientos me ayudaron a comprender mejor cómo funciona un sistema ope
 
 ---
 
+# Evidencias
+
+A continuación se muestran las capturas de pantalla de las tareas realizadas.
+
+### Bandit (OverTheWire)
+
+![Captura de Bandit](imagenes/bandit.png)
+
+### Menú en bash
+
+![Captura del menú en bash](imagenes/menu.png)
+
+### Scripts de shell_linux.pdf
+
+![Captura de los scripts](imagenes/scripts.png)
+
+### TryHackMe - Linux Fundamentals
+
+![Captura de Linux Fundamentals](imagenes/thm-linux.png)
+
+### TryHackMe - Windows Fundamentals
+
+![Captura de Windows Fundamentals](imagenes/thm-windows.png)
+
+---
+
 # Criterios de Evaluación
 
 | Criterio      | Porcentaje |
@@ -219,7 +448,7 @@ Estos conocimientos me ayudaron a comprender mejor cómo funciona un sistema ope
 
 # Conclusión
 
-Esta bitácora reúne los principales temas y actividades realizadas durante las clases de **Sistemas Operativos**.
+Esta bitácora reúne los principales temas y actividades realizadas durante las clases de **Sistemas Operativos**, junto con las tareas de práctica en Linux, bash, Bandit y TryHackMe.
 
 El aprendizaje de Linux y la terminal será útil para continuar desarrollando conocimientos relacionados con la informática, programación y administración de sistemas.
 
