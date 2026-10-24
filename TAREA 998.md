@@ -1,9 +1,9 @@
 # `Bitácora de Clase / Jose Daniel`
 
-![Materia](https://img.shields.io/badge/Materia-Sistemas%20Operativos-blue)
-![Linux](https://img.shields.io/badge/Linux-Terminal-black?logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Scripts-green?logo=gnubash&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-Completado-red?logo=tryhackme&logoColor=white)
+[![Materia](https://img.shields.io/badge/Materia-Sistemas%20Operativos-blue)](#clase-1---sistemas-operativos)
+[![Linux](https://img.shields.io/badge/Linux-Terminal-black?logo=linux&logoColor=white)](#comandos-aprendidos)
+[![Bash](https://img.shields.io/badge/Bash-Scripts-green?logo=gnubash&logoColor=white)](SCRIPTS/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Completado-red?logo=tryhackme&logoColor=white)](#evidencias)
 
 > **Materia:** Sistemas Operativos
 > **Alumno:** Jose Daniel
