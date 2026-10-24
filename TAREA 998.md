@@ -1,22 +1,20 @@
 <div align="center">
 
-```
- _       ___   _   _   _   _  __  __
-| |     |_ _| | \ | | | | | | \ \/ /
-| |      | |  |  \| | | | | |  \  /
-| |___   | |  | |\  | | |_| |  /  \
-|_____| |___| |_| \_|  \___/  /_/\_\
-```
-
-```
+<table align="center">
+<tr>
+<td>
+<pre>
     .--.
-   |o_o |
-   |:_/ |
-  //   \ \
- (|     | )
-/'\_   _/`\
+   |o_o |       _       ___   _   _   _   _  __  __
+   |:_/ |      | |     |_ _| | \ | | | | | | \ \/ /
+  //   \ \     | |      | |  |  \| | | | | |  \  /
+ (|     | )    | |___   | |  | |\  | | |_| |  /  \
+/'\_   _/`\    |_____| |___| |_| \_|  \___/  /_/\_\
 \___)=(___/
-```
+</pre>
+</td>
+</tr>
+</table>
 
 # Bitácora
 
@@ -37,28 +35,36 @@
 | **Alumno** | Jose Daniel |
 | **Tema principal** | Sistemas Operativos y Linux |
 
-> [!NOTE]
-> Esta bitácora reúne los temas de las clases y las tareas de práctica realizadas en la materia.
-
 ---
 
 ## Índice
 
 <div align="center">
 
-[Clases](#clase-1---sistemas-operativos) · [Tareas](#tareas-realizadas) · [Comandos](#comandos-aprendidos) · [Conceptos](#conceptos-importantes) · [Glosario](#glosario) · [Windows vs Linux](#windows-vs-linux) · [Evidencias](#evidencias) · [Conclusión](#conclusión)
+[Introducción](#introducción) · [Clases](#clase-1---sistemas-operativos) · [Tareas](#tareas-realizadas) · [Comandos](#comandos-aprendidos) · [Conceptos](#conceptos-importantes) · [Glosario](#glosario) · [Windows vs Linux](#windows-vs-linux) · [Evidencias](#evidencias) · [Evaluación](#criterios-de-evaluación) · [Conclusión](#conclusión)
 
 </div>
 
 ---
 
+# Introducción
+
+La presente bitácora documenta, de manera ordenada, los temas estudiados en las sesiones de clase de **Sistemas Operativos**, así como las actividades prácticas desarrolladas con **Linux**, la terminal y la programación de scripts en **bash**.
+
+> [!NOTE]
+> Cada sección incluye los temas abordados, los aprendizajes obtenidos y las evidencias correspondientes, con enlaces a los archivos almacenados en este repositorio.
+
+<p align="right"><a href="#índice">↑ volver al índice</a></p>
+
+---
+
 # Clase 1 - Sistemas Operativos
 
-En la primera clase vimos qué son los **sistemas operativos**, para qué sirven y cuáles son sus principales características.
+En la primera sesión se estudió qué son los **sistemas operativos**, cuál es su función y cuáles son sus principales características.
 
-También aprendimos sobre las **distribuciones** y las diferentes **versiones** de los sistemas operativos.
+Asimismo, se revisaron las **distribuciones** y las diferentes **versiones** de los sistemas operativos.
 
-### Temas vistos
+### Temas abordados
 
 * Sistemas operativos
 * Distribuciones
@@ -67,15 +73,15 @@ También aprendimos sobre las **distribuciones** y las diferentes **versiones** 
 * macOS
 * Linux
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí que un sistema operativo es el software encargado de administrar los recursos de una computadora y permitir que el usuario pueda interactuar con ella.
+Comprendí que un sistema operativo es el software encargado de administrar los recursos de una computadora y de permitir que el usuario interactúe con ella.
 
-También aprendí que existen diferentes sistemas operativos y que Linux cuenta con diferentes distribuciones.
+También aprendí que existen diferentes sistemas operativos y que Linux cuenta con diversas distribuciones.
 
-### Lo que más me llamó la atención
+### Aspecto destacado
 
-Me llamó la atención que Linux no es solamente un sistema operativo, sino que existen diferentes distribuciones que pueden tener diferentes características y herramientas.
+Me llamó la atención que Linux no es únicamente un sistema operativo, sino que existen distintas distribuciones con características y herramientas propias.
 
 <p align="right"><a href="#índice">↑ volver al índice</a></p>
 
@@ -83,13 +89,11 @@ Me llamó la atención que Linux no es solamente un sistema operativo, sino que 
 
 # Clase 2 - Linux y la Terminal
 
-En la segunda clase vimos **Linux** y su **terminal**.
+En la segunda sesión se trabajó con **Linux** y su **terminal**.
 
-Aprendimos a utilizar algunos comandos básicos para navegar entre directorios y trabajar desde la terminal.
+Se utilizaron comandos básicos para desplazarse entre directorios y operar desde la línea de comandos. Además, se compararon algunas diferencias entre **Windows y Linux**.
 
-También comparamos algunas diferencias entre **Windows y Linux**.
-
-### Temas vistos
+### Temas abordados
 
 * Linux
 * Terminal
@@ -98,15 +102,15 @@ También comparamos algunas diferencias entre **Windows y Linux**.
 * Windows
 * Diferencias entre Windows y Linux
 
-### Lo que aprendí
+### Aprendizajes
 
 Aprendí que la terminal permite interactuar con el sistema operativo mediante comandos.
 
-También aprendí que muchas tareas que normalmente realizamos mediante una interfaz gráfica pueden hacerse directamente desde la terminal.
+También comprendí que muchas tareas que habitualmente se realizan mediante una interfaz gráfica pueden ejecutarse directamente desde la terminal.
 
 ### Actividad realizada
 
-Durante la clase practicamos la navegación entre carpetas utilizando diferentes comandos de Linux.
+Durante la clase se practicó la navegación entre carpetas con diferentes comandos de Linux.
 
 ```bash
 pwd
@@ -120,11 +124,11 @@ cd
 
 # Clase 3 - Comandos de Linux
 
-En la última clase vimos diferentes **comandos de Linux** y practicamos su utilización desde la terminal.
+En la última sesión se estudiaron distintos **comandos de Linux** y se practicó su uso desde la terminal.
 
-Aprendimos comandos para consultar información, navegar entre directorios y trabajar con archivos y carpetas.
+Se emplearon comandos para consultar información, navegar entre directorios y trabajar con archivos y carpetas.
 
-### Temas vistos
+### Temas abordados
 
 * Comandos
 * Archivos
@@ -132,14 +136,14 @@ Aprendimos comandos para consultar información, navegar entre directorios y tra
 * Terminal
 * Navegación
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí que los comandos permiten realizar diferentes acciones de manera rápida desde la terminal.
+Aprendí que los comandos permiten realizar diversas acciones de forma rápida desde la terminal.
 
-También aprendí que es importante escribir correctamente los comandos porque un pequeño error puede hacer que no funcionen.
+También comprendí la importancia de escribir correctamente cada comando, ya que un pequeño error puede impedir su funcionamiento.
 
 > [!TIP]
-> Si no recuerdas qué hace un comando, usa `man comando` para ver su manual.
+> Para consultar qué hace un comando, se puede utilizar `man comando`, que muestra su manual.
 
 <p align="right"><a href="#índice">↑ volver al índice</a></p>
 
@@ -147,7 +151,7 @@ También aprendí que es importante escribir correctamente los comandos porque u
 
 # Tareas Realizadas
 
-Además de las clases, realicé diferentes tareas para practicar **Linux, la terminal y los scripts en bash**.
+Además de las clases, se desarrollaron diversas tareas para reforzar el uso de **Linux, la terminal y los scripts en bash**.
 
 ### Línea de tiempo
 
@@ -184,9 +188,9 @@ Windows Fundamentals .. [██████████] 100%
 ![Entrega](https://img.shields.io/badge/Entrega-09%2F10-orange?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square)
 
-Me conecté por **SSH** al servidor de Bandit y fui resolviendo los niveles uno por uno, usando la contraseña de cada nivel para entrar al siguiente.
+Se realizó la conexión por **SSH** al servidor de Bandit y se resolvieron los niveles de forma sucesiva, utilizando la contraseña obtenida en cada uno para acceder al siguiente.
 
-### Temas vistos
+### Temas abordados
 
 * SSH
 * Búsqueda de archivos
@@ -194,12 +198,12 @@ Me conecté por **SSH** al servidor de Bandit y fui resolviendo los niveles uno 
 * Redirecciones
 * Codificación de datos
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí a combinar comandos para encontrar información oculta dentro del sistema. También reforcé el uso de la terminal.
+Aprendí a combinar comandos para localizar información oculta dentro del sistema y reforcé el manejo de la terminal.
 
 <details>
-<summary><b>Ver los comandos que usé en Bandit</b></summary>
+<summary><b>Ver los comandos utilizados en Bandit</b></summary>
 
 ```bash
 ls
@@ -221,9 +225,9 @@ base64
 ![Entrega](https://img.shields.io/badge/Entrega-16%2F10-orange?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square)
 
-Desarrollé un script en bash con un **menú interactivo** que muestra varias opciones al usuario.
+Se desarrolló un script en bash con un **menú interactivo** que presenta diversas opciones al usuario.
 
-### Temas vistos
+### Temas abordados
 
 * Scripts en bash
 * Condicional `case`
@@ -231,9 +235,9 @@ Desarrollé un script en bash con un **menú interactivo** que muestra varias op
 * Entrada de datos con `read`
 * Permisos de ejecución
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí a crear un programa que se repite hasta que el usuario elige salir. También aprendí a validar opciones incorrectas para que el script no falle.
+Aprendí a crear un programa que se repite hasta que el usuario elige salir, y a validar opciones incorrectas para evitar fallos en el script.
 
 <details>
 <summary><b>Ver ejemplo del código del menú</b></summary>
@@ -256,7 +260,7 @@ done
 
 </details>
 
-Para ejecutarlo:
+Ejecución del script:
 
 ```console
 jose@linux:~$ chmod +x menu.sh
@@ -270,9 +274,9 @@ jose@linux:~$ ./menu.sh
 ![Entrega](https://img.shields.io/badge/Entrega-16%2F10-orange?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square)
 
-Realicé los **18 scripts** del PDF y probé cada uno en la terminal.
+Se elaboraron los **18 scripts** indicados en el documento y cada uno fue probado en la terminal.
 
-### Temas vistos
+### Temas abordados
 
 * Variables
 * Condicionales (`if`)
@@ -281,9 +285,9 @@ Realicé los **18 scripts** del PDF y probé cada uno en la terminal.
 * Operaciones aritméticas
 * Manejo de archivos
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí que un error pequeño de sintaxis puede hacer que el script no funcione, por lo que es importante revisar bien el código.
+Comprobé que un error pequeño de sintaxis puede impedir el funcionamiento de un script, por lo que es fundamental revisar el código con atención.
 
 ---
 
@@ -292,11 +296,11 @@ Aprendí que un error pequeño de sintaxis puede hacer que el script no funcione
 ![Entrega](https://img.shields.io/badge/Entrega-16%2F10-orange?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square)
 
-Investigué los temas de la **unidad 1** en fuentes confiables y documentación oficial.
+Se investigaron los temas de la **unidad 1** en fuentes confiables y documentación oficial.
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí a organizar la información con mis propias palabras, destacar los conceptos principales y agregar las referencias consultadas.
+Aprendí a organizar la información con mis propias palabras, destacar los conceptos principales e incluir las referencias consultadas.
 
 ---
 
@@ -305,9 +309,9 @@ Aprendí a organizar la información con mis propias palabras, destacar los conc
 ![Entrega](https://img.shields.io/badge/Entrega-23%2F10-orange?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square)
 
-Completé las salas del módulo usando la máquina virtual de TryHackMe desde el navegador.
+Se completaron las salas del módulo mediante la máquina virtual de TryHackMe, ejecutada desde el navegador.
 
-### Temas vistos
+### Temas abordados
 
 * Navegación por el sistema de archivos
 * Comandos esenciales
@@ -316,9 +320,9 @@ Completé las salas del módulo usando la máquina virtual de TryHackMe desde el
 * Permisos
 * Tareas automatizadas
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí a practicar los comandos de Linux en un entorno real y a responder las preguntas de cada sala.
+Practiqué los comandos de Linux en un entorno real y respondí las preguntas de cada sala.
 
 ---
 
@@ -327,9 +331,9 @@ Aprendí a practicar los comandos de Linux en un entorno real y a responder las 
 ![Entrega](https://img.shields.io/badge/Entrega-23%2F10-orange?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completada-brightgreen?style=flat-square)
 
-Realicé las salas del módulo para conocer mejor el sistema operativo **Windows**.
+Se realizaron las salas del módulo para conocer con mayor detalle el sistema operativo **Windows**.
 
-### Temas vistos
+### Temas abordados
 
 * Estructura del sistema
 * Usuarios y permisos
@@ -338,9 +342,9 @@ Realicé las salas del módulo para conocer mejor el sistema operativo **Windows
 * Herramientas administrativas
 * Medidas de seguridad integradas
 
-### Lo que aprendí
+### Aprendizajes
 
-Aprendí cómo funciona Windows por dentro y pude compararlo con Linux, lo que se relaciona con la sección de **Windows vs Linux**.
+Comprendí el funcionamiento interno de Windows y pude compararlo con Linux, lo que se relaciona con la sección de **Windows vs Linux**.
 
 ---
 
@@ -349,9 +353,9 @@ Aprendí cómo funciona Windows por dentro y pude compararlo con Linux, lo que s
 ![Tipo](https://img.shields.io/badge/Tipo-Diaria-blueviolet?style=flat-square)
 ![Cuenta](https://img.shields.io/badge/Cuenta%20como-Participaci%C3%B3n-brightgreen?style=flat-square)
 
-Esta es una tarea diaria que cuenta como **participación**.
+Se trata de una tarea diaria que cuenta como **participación**.
 
-Cada día busqué una noticia relacionada con tecnología, ciberseguridad o Linux, la leí y compartí el enlace con un breve comentario sobre por qué me pareció relevante.
+Cada día se seleccionó una noticia relacionada con tecnología, ciberseguridad o Linux, y se compartió su enlace con un breve comentario sobre su relevancia.
 
 <p align="right"><a href="#índice">↑ volver al índice</a></p>
 
@@ -373,7 +377,7 @@ Cada día busqué una noticia relacionada con tecnología, ciberseguridad o Linu
 | `cat`   | Muestra el contenido de un archivo   |
 
 > [!WARNING]
-> El comando `rm` elimina archivos de forma permanente, sin enviarlos a una papelera. Úsalo con cuidado.
+> El comando `rm` elimina los archivos de forma permanente, sin enviarlos a una papelera. Debe utilizarse con precaución.
 
 <p align="right"><a href="#índice">↑ volver al índice</a></p>
 
@@ -387,7 +391,7 @@ Cada día busqué una noticia relacionada con tecnología, ciberseguridad o Linu
 
 ### Sistema Operativo
 
-Es el software principal de una computadora. Se encarga de administrar los recursos del sistema y permitir la interacción entre el usuario y el hardware.
+Es el software principal de una computadora. Se encarga de administrar los recursos del sistema y de permitir la interacción entre el usuario y el hardware.
 
 ### Linux
 
@@ -395,7 +399,7 @@ Es un sistema operativo de código abierto basado en el kernel de Linux. Cuenta 
 
 ### Distribución
 
-Es una versión de Linux que incluye el kernel junto con diferentes programas, herramientas y configuraciones.
+Es una versión de Linux que incluye el kernel junto con diversos programas, herramientas y configuraciones.
 
 </td>
 <td width="50%" valign="top">
@@ -420,7 +424,7 @@ Es una carpeta utilizada para organizar archivos y otros directorios.
 | :------- | :------------------------------------------------------------------ |
 | Kernel   | Núcleo del sistema operativo, comunica el software con el hardware  |
 | Script   | Archivo con una lista de comandos que se ejecutan automáticamente   |
-| Bash     | Intérprete de comandos más usado en Linux                           |
+| Bash     | Intérprete de comandos más utilizado en Linux                       |
 | SSH      | Protocolo para conectarse de forma segura a otra computadora        |
 | Permisos | Reglas que indican quién puede leer, escribir o ejecutar un archivo |
 
@@ -443,7 +447,7 @@ Es una carpeta utilizada para organizar archivos y otros directorios.
 
 # Actividades Realizadas
 
-Durante las clases realizamos diferentes actividades relacionadas con los sistemas operativos y Linux.
+Durante el curso se llevaron a cabo diversas actividades relacionadas con los sistemas operativos y Linux.
 
 ### Actividades principales
 
@@ -455,36 +459,36 @@ Durante las clases realizamos diferentes actividades relacionadas con los sistem
 * Comparación entre Windows y Linux.
 * Práctica de comandos básicos.
 * Resolución de niveles de Bandit en OverTheWire.
-* Creación de un menú y de scripts en bash.
+* Elaboración de un menú y de scripts en bash.
 * Realización de los módulos Linux Fundamentals y Windows Fundamentals de TryHackMe.
 
 ---
 
 # Dificultades
 
-Al principio puede resultar complicado recordar todos los comandos y su función.
+Al inicio resultó complicado recordar todos los comandos y su función.
 
 Una de las principales dificultades fue acostumbrarme a utilizar la terminal en lugar de realizar las acciones mediante una interfaz gráfica.
 
-También fue difícil depurar los errores de sintaxis al hacer los scripts en bash y avanzar en los niveles de Bandit.
+También fue complejo depurar los errores de sintaxis al elaborar los scripts en bash y avanzar en los niveles de Bandit.
 
-Sin embargo, con la práctica los comandos se vuelven más fáciles de recordar y utilizar.
+Sin embargo, con la práctica constante los comandos se vuelven más fáciles de recordar y utilizar.
 
 ---
 
-# Lo que más aprendí
+# Aprendizaje Principal
 
-> La terminal es una herramienta muy útil para administrar un sistema operativo y realizar diferentes tareas de manera rápida mediante comandos.
+> La terminal es una herramienta muy útil para administrar un sistema operativo y realizar diversas tareas de manera rápida mediante comandos.
 
 ---
 
 # Reflexión General
 
-Durante estas clases aprendí los conceptos básicos relacionados con los **sistemas operativos**, sus distribuciones y versiones.
+Durante estas sesiones adquirí los conceptos básicos relacionados con los **sistemas operativos**, sus distribuciones y versiones.
 
-También aprendí a utilizar **Linux y su terminal**, además de diferentes comandos para trabajar con archivos y directorios.
+Asimismo, aprendí a utilizar **Linux y su terminal**, junto con diversos comandos para trabajar con archivos y directorios.
 
-Estos conocimientos me ayudaron a comprender mejor cómo funciona un sistema operativo y cómo podemos interactuar con él utilizando comandos.
+Estos conocimientos me permitieron comprender mejor el funcionamiento de un sistema operativo y la forma de interactuar con él mediante comandos.
 
 <p align="right"><a href="#índice">↑ volver al índice</a></p>
 
@@ -492,7 +496,7 @@ Estos conocimientos me ayudaron a comprender mejor cómo funciona un sistema ope
 
 # Evidencias
 
-Todos los archivos de las tareas están en este mismo repositorio.
+Todos los archivos de las tareas se encuentran en este mismo repositorio.
 
 <div align="center">
 
@@ -501,11 +505,9 @@ Todos los archivos de las tareas están en este mismo repositorio.
 [![Scripts](https://img.shields.io/badge/Scripts-SCRIPTS%2F-blue?style=for-the-badge&logo=gnubash&logoColor=white)](SCRIPTS/)
 [![Investigación](https://img.shields.io/badge/Investigaci%C3%B3n-.md-orange?style=for-the-badge)](Investigaci%C3%B3n.md)
 
-### Demo del menú en bash
+### Demostración del menú en bash
 
-[![Demo del menú en bash](https://asciinema.org/a/axkEk8Fd9ptOFGbT.svg)](https://asciinema.org/a/axkEk8Fd9ptOFGbT)
-
-[Ver la grabación en asciinema](https://asciinema.org/a/axkEk8Fd9ptOFGbT) · [Archivo de la grabación](TAREA-993.cast)
+[▶ Ver la grabación en asciinema](https://asciinema.org/a/axkEk8Fd9ptOFGbT)
 
 ### TryHackMe - Linux Fundamentals
 
@@ -523,6 +525,8 @@ Todos los archivos de las tareas están en este mismo repositorio.
 
 # Criterios de Evaluación
 
+### General
+
 | Criterio      | Porcentaje |
 | :------------ | :--------: |
 | Examen        | 30%        |
@@ -531,13 +535,22 @@ Todos los archivos de las tareas están en este mismo repositorio.
 | Asistencia    | 10%        |
 | **Total**     | **100%**   |
 
+### Parcial 2
+
+| Criterio      | Porcentaje |
+| :------------ | :--------: |
+| Tareas        | 60%        |
+| Participación | 30%        |
+| Asistencia    | 10%        |
+| **Total**     | **100%**   |
+
 ---
 
 # Conclusión
 
-Esta bitácora reúne los principales temas y actividades realizadas durante las clases de **Sistemas Operativos**, junto con las tareas de práctica en Linux, bash, Bandit y TryHackMe.
+Esta bitácora reúne los principales temas y actividades realizados durante las clases de **Sistemas Operativos**, junto con las prácticas desarrolladas en Linux, bash, Bandit y TryHackMe.
 
-El aprendizaje de Linux y la terminal será útil para continuar desarrollando conocimientos relacionados con la informática, programación y administración de sistemas.
+El aprendizaje de Linux y la terminal resultará útil para continuar desarrollando conocimientos relacionados con la informática, la programación y la administración de sistemas.
 
 ---
 
