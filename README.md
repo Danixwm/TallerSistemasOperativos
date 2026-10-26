@@ -1,6 +1,453 @@
+
+<div align="center">
+
+<pre>
+            _       ___   _   _   _   _  __  __
+           | |     |_ _| | \ | | | | | | \ \/ /
+          | |      | |  |  \| | | | | |  \  /
+          | |___   | |  | |\  | | |_| |  /  \
+           |_____| |___| |_| \_|  \___/  /_/\_\
+</pre>
+
+# ✦ BITÁCORA ✦
+### SISTEMAS OPERATIVOS
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&height=50&lines=Jose+Daniel;Sistemas+Operativos;Linux+y+Bash)
+
+[![Linux](https://img.shields.io/badge/Linux-Terminal-black?style=for-the-badge&logo=linux&logoColor=white)](#comandos-utilizados)
+[![Bash](https://img.shields.io/badge/Bash-Scripts-green?style=for-the-badge&logo=gnubash&logoColor=white)](SCRIPTS/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Prácticas-red?style=for-the-badge&logo=tryhackme&logoColor=white)](#tarea-989---linux-fundamentals)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositorio-blue?style=for-the-badge&logo=github&logoColor=white)](#tarea-999---github)
+
+---
+
+### NAVEGACIÓN
+
+[![Parcial 1](https://img.shields.io/badge/PARCIAL-1-2563eb?style=for-the-badge)](#parcial-1)
+[![Parcial 2](https://img.shields.io/badge/PARCIAL-2-16a34a?style=for-the-badge)](#parcial-2)
+[![Parcial 3](https://img.shields.io/badge/PARCIAL-3-9333ea?style=for-the-badge)](#parcial-3)
+
+</div>
+
+---
+
+# PARCIAL 1
+
+En este parcial vimos los conceptos básicos de los sistemas operativos, empezamos a trabajar con Linux y practicamos algunos comandos desde la terminal.
+
+## Clases
+
+### Clase 1 - Sistemas Operativos
+
+Vimos qué es un sistema operativo y para qué sirve. También hablamos de las versiones y distribuciones que existen, principalmente Windows, macOS y Linux.
+
+Un sistema operativo es el encargado de administrar los recursos de la computadora y permitir que podamos utilizar los programas y dispositivos.
+
+### Clase 2 - Linux y la terminal
+
+Empezamos a trabajar con Linux y conocimos su terminal. Practicamos cómo movernos entre directorios y consultar los archivos de una carpeta.
+
+Algunos comandos que utilizamos fueron:
+
+```bash
+pwd
+ls
+cd
+mkdir
+touch
+```
+
+También vimos algunas diferencias entre Windows y Linux, sobre todo en la manera de utilizar la terminal.
+
+### Clase 3 - Comandos de Linux
+
+Seguimos practicando comandos para crear, mover, copiar y eliminar archivos.
+
+Algo importante fue aprender a escribir correctamente los comandos, ya que cualquier error puede hacer que no funcionen.
+
+También vimos que podemos consultar información de un comando utilizando:
+
+```bash
+man ls
+```
+
+---
+
+## Tareas del Parcial 1
+
+| Tarea | Actividad |
+|---|---|
+| #999 | Crear cuenta de GitHub y repositorio |
+| #998 | Llevar una bitácora de clase |
+| #997 | Práctica de comandos |
+| #995 | Niveles gratuitos de Vim Adventures |
+| #994 | Instalar VirtualBox y una distribución de Linux |
+
+**Fecha límite:** 21/09/2026
+
+### Tarea #999 - GitHub
+
+Creamos una cuenta de GitHub y un repositorio para subir las actividades de la materia.
+
+GitHub nos permite guardar los archivos de nuestros proyectos y llevar un registro de los cambios realizados.
+
+### Tarea #998 - Bitácora de clase
+
+Esta bitácora corresponde a la tarea #998. Aquí se registran los temas vistos durante las clases, las actividades realizadas y algunas evidencias.
+
+### Tarea #997 - Práctica de comandos
+
+Practicamos diferentes comandos desde la terminal de Linux para movernos entre carpetas y trabajar con archivos.
+
+Los comandos principales fueron `ls`, `pwd`, `cd`, `mkdir`, `touch`, `cp`, `mv` y `rm`.
+
+### Tarea #995 - Vim Adventures
+
+La actividad consistió en realizar los niveles gratuitos de Vim Adventures, un juego que ayuda a practicar los movimientos y comandos del editor Vim.
+
+**Página:** https://vim-adventures.com/
+
+### Tarea #994 - VirtualBox y Linux
+
+La actividad consistió en instalar VirtualBox y una distribución de Linux para trabajar en una máquina virtual.
+
+Esto permite utilizar Linux dentro de otro sistema operativo sin tener que reemplazarlo.
+
+---
+
+## Evaluación del Parcial 1
+
+| Criterio | Porcentaje |
+|---|---|
+| Examen | 30% |
+| Tareas | 30% |
+| Participación | 30% |
+| Asistencia | 10% |
+| **Total** | **100%** |
+
+<div align="right">
+
+[↑ Volver al inicio](#-bitácora-)
+
+</div>
+
+---
+
+# PARCIAL 2
+
+En este parcial trabajamos más con la terminal, empezamos a crear scripts en Bash y realizamos ejercicios en plataformas como OverTheWire y TryHackMe.
+
+## Tareas del Parcial 2
+
+| Tarea | Actividad | Entrega |
+|---|---|---|
+| #996 | Bandit - OverTheWire | 09/10/2026 |
+| #993 | Menú en Bash | 16/10/2026 |
+| #992 | 18 scripts de Bash | 16/10/2026 |
+| #990 | Investigación de la unidad 1 | 16/10/2026 |
+| #989 | Linux Fundamentals | 23/10/2026 |
+| #988 | Windows Fundamentals | 23/10/2026 |
+
+### Accesos a las actividades
+
+[![Bandit](https://img.shields.io/badge/Bandit-OverTheWire-black?style=for-the-badge)](bandit.txt)
+[![Menú](https://img.shields.io/badge/Menú-Bash-green?style=for-the-badge&logo=gnubash&logoColor=white)](Menu/)
+[![Scripts](https://img.shields.io/badge/18-Scripts-blue?style=for-the-badge&logo=linux&logoColor=white)](SCRIPTS/)
+[![Investigación](https://img.shields.io/badge/Unidad_1-Investigación-orange?style=for-the-badge)](Investigaci%C3%B3n.md)
+
+---
+
+### Tarea #996 - Bandit (OverTheWire)
+
+Realizamos ejercicios de Bandit utilizando una conexión SSH. En cada nivel teníamos que encontrar una contraseña para poder avanzar al siguiente.
+
+Durante los ejercicios utilizamos diferentes comandos de Linux para buscar archivos, leer información y encontrar contraseñas.
+
+Algunos comandos utilizados:
+
+```bash
+ls
+cat
+find
+grep
+sort
+uniq
+strings
+base64
+```
+
+**Página:** https://overthewire.org/wargames/bandit/
+
+**Archivo:** [Ejercicios de Bandit](bandit.txt)
+
+---
+
+### Tarea #993 - Menú en Bash
+
+Creamos un menú utilizando Bash, con diferentes opciones que permiten ejecutar scripts desde la terminal.
+
+Para hacerlo utilizamos un ciclo `while`, la estructura `case` y el comando `read`, que permite recibir la opción elegida por el usuario.
+
+También agregamos colores para que el menú se viera mejor y fuera más fácil identificar las opciones.
+
+**Carpeta:** [Menú en Bash](Menu/)
+
+#### Demostración
+
+[![Ver grabación](https://img.shields.io/badge/▶_VER-GRABACIÓN-FF5F5F?style=for-the-badge)](https://asciinema.org/a/axkEk8Fd9ptOFGbT)
+
+[Ver ejecución del menú en asciinema](https://asciinema.org/a/axkEk8Fd9ptOFGbT)
+
+---
+
+### Tarea #992 - 18 scripts en Bash
+
+Realizamos los 18 scripts que aparecen en el archivo `shell_linux.pdf`.
+
+Con estos ejercicios practicamos variables, condicionales, ciclos y diferentes comandos de Bash.
+
+También aprendimos a ejecutar los archivos desde la terminal y corregir errores de sintaxis.
+
+Para dar permisos de ejecución a un archivo utilizamos:
+
+```bash
+chmod +x archivo.sh
+```
+
+Y para ejecutarlo:
+
+```bash
+./archivo.sh
+```
+
+**Archivos:** [Carpeta SCRIPTS](SCRIPTS/)
+
+---
+
+### Tarea #990 - Investigación de la unidad 1
+
+Realizamos una investigación sobre los temas de la primera unidad de Sistemas Operativos.
+
+Los puntos investigados fueron:
+
+- Historia de los sistemas operativos.
+- Estructura de los sistemas operativos.
+- Interfaces de comandos: CMD, Bash y PowerShell.
+- Variables de entorno.
+- Origen de Linux.
+- Comercialización de los sistemas operativos.
+- Guerra de los sistemas operativos.
+
+La investigación se documentó en Markdown para subirla al repositorio de GitHub.
+
+**Archivo:** [Investigación de la unidad 1](Investigaci%C3%B3n.md)
+
+---
+
+### Tarea #989 - Linux Fundamentals
+
+Realizamos el módulo Linux Fundamentals de TryHackMe.
+
+Durante los ejercicios utilizamos una máquina Linux desde el navegador y practicamos diferentes comandos para trabajar con archivos, carpetas, permisos y procesos.
+
+Esta actividad nos permitió practicar varias cosas que ya habíamos visto en clase.
+
+**Plataforma:** https://tryhackme.com/
+
+#### Evidencia
+
+<div align="center">
+
+<img src="TryHackme-Linux.jpg" width="650" alt="Linux Fundamentals">
+
+</div>
+
+---
+
+### Tarea #988 - Windows Fundamentals
+
+Realizamos el módulo Windows Fundamentals de TryHackMe.
+
+Vimos diferentes herramientas de Windows, como el Administrador de tareas, el registro del sistema y la administración de usuarios.
+
+También aprendimos sobre los permisos y algunas opciones de seguridad del sistema operativo.
+
+**Plataforma:** https://tryhackme.com/
+
+#### Evidencia
+
+<div align="center">
+
+<img src="Tryhackme-Windows.jpg" width="650" alt="Windows Fundamentals">
+
+</div>
+
+---
+
+### Tarea #991 - Noticias
+
+También se asignó una actividad diaria que consistía en compartir una noticia relacionada con tecnología o informática.
+
+Esta actividad se tomaba en cuenta como participación durante las clases.
+
+---
+
+## Evaluación del Parcial 2
+
+| Criterio | Porcentaje |
+|---|---|
+| Tareas | 60% |
+| Participación | 30% |
+| Asistencia | 10% |
+| **Total** | **100%** |
+
+<div align="right">
+
+[↑ Volver al inicio](#-bitácora-)
+
+</div>
+
+---
+
+# PARCIAL 3
+
 ## CMD CHALLENGE
-<img width="1871" height="1088" alt="Captura de pantalla 2026-10-26 081750" src="https://github.com/user-attachments/assets/fc2c643c-9ddc-471c-a243-f6371f955924" />
 
+En esta actividad se trabaja con retos de comandos para practicar el uso de la terminal y resolver ejercicios utilizando instrucciones del sistema.
 
-## TAREA 993
-https://asciinema.org/a/axkEk8Fd9ptOFGbT
+### Evidencia
+
+<div align="center">
+
+<img width="900" alt="CMD Challenge" src="https://github.com/user-attachments/assets/fc2c643c-9ddc-471c-a243-f6371f955924" />
+
+</div>
+
+---
+
+## Actividades del Parcial 3
+
+| Tarea | Actividad | Entrega |
+|---|---|---|
+| #987 | Construir un jail/challenge | 06/11/2026 |
+| #986 | Menú en Bash con los 18 scripts | 13/11/2026 |
+| #985 | Herramienta en Python con el módulo `os` | 20/11/2026 |
+| #984 | Compilar Linux siguiendo Linux From Scratch | Por confirmar |
+| #983 | Investigación sobre X11, GNOME, KDE y XFCE | 27/11/2026 |
+| #982 | Crear un GIF explicativo | 20/11/2026 |
+| #981 | Script para mostrar características de un archivo | 20/11/2026 |
+| #980 | Juego en Bash | Por confirmar |
+
+### Tarea #987 - Jail / Challenge
+
+La actividad consiste en construir un reto relacionado con Linux, tomando como referencia el video proporcionado.
+
+**Video:** https://www.youtube.com/watch?v=jAvAacuWlwo
+
+### Tarea #986 - Menú con los 18 scripts
+
+Se debe crear un menú en Bash que permita seleccionar y ejecutar los 18 scripts realizados anteriormente.
+
+### Tarea #985 - Herramienta en Python
+
+Se debe crear una herramienta en Python que permita interactuar con el sistema operativo utilizando el módulo `os`.
+
+### Tarea #984 - Linux From Scratch
+
+La actividad consiste en compilar Linux siguiendo la guía de Linux From Scratch.
+
+**Página:** https://www.linuxfromscratch.org/
+
+### Tarea #983 - Entornos gráficos de Linux
+
+Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
+
+### Tarea #982 - GIF explicativo
+
+Crear un GIF que explique algún concepto relacionado con los temas vistos.
+
+### Tarea #981 - Características de un archivo
+
+Crear un script en Bash que permita consultar y mostrar las características de un archivo.
+
+### Tarea #980 - Juego en Bash
+
+Crear un juego utilizando Bash.
+
+---
+
+# COMANDOS UTILIZADOS
+
+Estos son algunos de los comandos de Linux que hemos utilizado durante las clases y actividades.
+
+| Comando | Función |
+|---|---|
+| `pwd` | Muestra la ubicación actual |
+| `ls` | Muestra los archivos y carpetas |
+| `cd` | Cambia de directorio |
+| `mkdir` | Crea una carpeta |
+| `touch` | Crea un archivo vacío |
+| `cat` | Muestra el contenido de un archivo |
+| `cp` | Copia archivos |
+| `mv` | Mueve o renombra archivos |
+| `rm` | Elimina archivos |
+| `clear` | Limpia la terminal |
+| `chmod` | Cambia permisos de archivos |
+| `find` | Busca archivos |
+| `grep` | Busca texto |
+| `man` | Muestra el manual de un comando |
+
+---
+
+# ALGUNOS CONCEPTOS
+
+**Kernel:** Es el núcleo del sistema operativo y se encarga de administrar los recursos del hardware.
+
+**Bash:** Es un intérprete de comandos que permite ejecutar instrucciones y scripts.
+
+**Terminal:** Es una herramienta que permite comunicarnos con el sistema operativo mediante comandos.
+
+**Script:** Es un archivo que contiene instrucciones que pueden ejecutarse desde la terminal.
+
+**SSH:** Es un protocolo que permite conectarse de forma segura a otra computadora.
+
+**Distribución de Linux:** Es un sistema operativo formado por el kernel de Linux y diferentes herramientas y programas.
+
+---
+
+# WINDOWS Y LINUX
+
+| Característica | Windows | Linux |
+|---|---|---|
+| Interfaz gráfica | Sí | Sí |
+| Terminal | PowerShell y CMD | Bash y otras shells |
+| Código abierto | Principalmente no | Generalmente sí |
+| Personalización | Media | Alta |
+| Distribuciones | No como Linux | Sí |
+| Uso de comandos | Sí | Sí |
+
+---
+
+# LO APRENDIDO
+
+Durante las clases hemos visto cómo funcionan los sistemas operativos y empezamos a utilizar Linux desde la terminal.
+
+Al principio puede ser complicado recordar todos los comandos, pero con los ejercicios se vuelve más sencillo saber cuál utilizar.
+
+También aprendimos a crear scripts en Bash y a ejecutar diferentes instrucciones desde un mismo menú.
+
+Las actividades de Bandit y TryHackMe ayudaron a practicar los comandos y a conocer otras herramientas que se utilizan en Linux y Windows.
+
+---
+
+<div align="center">
+
+### ✦ FIN DE LA BITÁCORA ✦
+
+<img width="250" alt="Walking Polar Bear" src="https://github.com/user-attachments/assets/14f5121b-cfbf-4cda-9f7d-ebfcc7590991" />
+
+**Jose Daniel | Sistemas Operativos**
+
+[![Volver arriba](https://img.shields.io/badge/↑_VOLVER-AL_INICIO-2563eb?style=for-the-badge)](#-bitácora-)
+
+</div>
