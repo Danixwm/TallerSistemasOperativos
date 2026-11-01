@@ -338,12 +338,41 @@ En esta actividad se trabaja con retos de comandos para practicar el uso de la t
 | #981 | Script para mostrar características de un archivo | 20/11/2026 |
 | #980 | Juego en Bash | Por confirmar |
 
-### Tarea #987 - Jail / Challenge
+## Tarea #987 – Creación de un Jail en Python
 
-La actividad consiste en construir un reto relacionado con Linux, tomando como referencia el video proporcionado.
+En esta actividad desarrollé un pequeño **Jail Shell utilizando Python**, tomando como referencia el reto explicado por el profesor. El objetivo fue crear una terminal con restricciones que impidieran ejecutar libremente cualquier comando y que obligara a buscar una manera diferente de acceder a un archivo secreto.
 
-**Video:** https://www.youtube.com/watch?v=jAvAacuWlwo
+### Desarrollo de la actividad
 
+Se creó el archivo principal `pysh.py`, el cual contiene las siguientes funciones:
+
+- **Sandbox:** crea automáticamente una carpeta llamada `sandbox` donde se almacena el archivo secreto `flag.txt`.
+- **Bucle interactivo:** utiliza `while True` para mantener activa la terminal hasta que el usuario decida salir o se cierre el programa.
+- **Validación con Regex:** revisa los caracteres introducidos y bloquea aquellos que no están permitidos.
+- **Subprocess:** permite ejecutar comandos de manera controlada utilizando `subprocess.run()` y `shell=False`.
+- **Comodines:** permite utilizar patrones como `*` para localizar archivos sin escribir su nombre completo.
+
+### Resolución del reto
+
+La restricción principal consistió en bloquear algunas letras necesarias para escribir directamente el nombre `flag.txt`. Por esta razón, el comando `cat flag.txt` no pasa la validación.
+
+Para resolverlo utilicé:
+
+```bash
+cat f*
+```
+
+El programa busca los archivos que coinciden con el patrón y muestra su contenido, permitiendo encontrar la bandera sin escribir el nombre completo.
+
+**Bandera obtenida:**
+
+```text
+FLAG{ENCONTRASTE-LA-BANDERA}
+```
+
+### Lo aprendido
+
+Con esta actividad practiqué el uso de expresiones regulares en Python, la ejecución de comandos mediante `subprocess`, el manejo de archivos y directorios, y el funcionamiento de los comodines. También comprendí cómo se pueden aplicar restricciones a una terminal para construir un reto básico de tipo CTF.
 ### Tarea #986 - Menú con los 18 scripts
 
 Se debe crear un menú en Bash que permita seleccionar y ejecutar los 18 scripts realizados anteriormente.
