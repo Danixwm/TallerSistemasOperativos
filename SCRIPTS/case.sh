@@ -11,7 +11,7 @@ case "$NOMBRE" in
     asier)
         echo "$NOMBRE dice: .NET me gusta"
         ;;
-    pello)
+    tuxtter)
         echo "$NOMBRE dice: el shell mola"
         ;;
     *)

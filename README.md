@@ -375,7 +375,7 @@ FLAG{ENCONTRASTE-LA-BANDERA}
 Con esta actividad practiqué el uso de expresiones regulares en Python, la ejecución de comandos mediante `subprocess`, el manejo de archivos y directorios, y el funcionamiento de los comodines. También comprendí cómo se pueden aplicar restricciones a una terminal para construir un reto básico de tipo CTF.
 ### Tarea #986 - Menú con los 18 scripts
 
-Se debe crear un menú en Bash que permita seleccionar y ejecutar los 18 scripts realizados anteriormente.
+[![asciicast](https://asciinema.org/a/CIuqHfYxwh2RShYf.svg)](https://asciinema.org/a/CIuqHfYxwh2RShYf)
 
 ### Tarea #985 - Herramienta en Python
 
