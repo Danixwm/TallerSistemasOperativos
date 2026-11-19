@@ -397,7 +397,7 @@ Crear un GIF que explique algún concepto relacionado con los temas vistos.
 
 ### Tarea #981 - Características de un archivo
 
-Crear un script en Bash que permita consultar y mostrar las características de un archivo.
+[![asciicast](https://asciinema.org/a/Yl9DuOSoJZTykC80.svg)](https://asciinema.org/a/Yl9DuOSoJZTykC80)
 
 ### Tarea #980 - Juego en Bash
 
