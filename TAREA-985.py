@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #Tarea 985 - Taller de Sistemas Operativos
-} 
+ 
 import os
 
 # Colores solo si la salida es una terminal y no se pidio NO_COLOR

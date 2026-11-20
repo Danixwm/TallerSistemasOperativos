@@ -392,10 +392,8 @@ La actividad consiste en compilar Linux siguiendo la guía de Linux From Scratch
 Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
 
 ### Tarea #982 - GIF explicativo
-# Variables en Bash
 
-![Variables en Bash](./img/variables-bash.gif)
-
+Crear un GIF que explique algún concepto relacionado con los temas vistos.
 
 ### Tarea #981 - Características de un archivo
 
