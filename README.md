@@ -393,7 +393,10 @@ Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
 
 ### Tarea #982 - GIF explicativo
 
-![Linux](./img/linux.gif)
+<p align="center">
+  <img src="./img/linux.gif" alt="Linux" width="600">
+</p>
+
 
 ### Tarea #981 - Características de un archivo
 
