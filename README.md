@@ -394,7 +394,6 @@ Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
 ### Tarea #982 - GIF explicativo
 
 <img src="img/Tutorial animado de variables en Bash.gif" alt="Tutorial Bash" width="600">
-s
 
 ### Tarea #981 - Características de un archivo
 
