@@ -393,7 +393,7 @@ Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
 
 ### Tarea #982 - GIF explicativo
 
-Crear un GIF que explique algún concepto relacionado con los temas vistos.
+![Linux](./img/linux.gif)
 
 ### Tarea #981 - Características de un archivo
 
