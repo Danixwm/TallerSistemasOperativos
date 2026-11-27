@@ -329,14 +329,14 @@ En esta actividad se trabaja con retos de comandos para practicar el uso de la t
 
 | Tarea | Actividad | Entrega |
 |---|---|---|
-| #987 | Construir un jail/challenge | 06/11/2026 |
-| #986 | Menú en Bash con los 18 scripts | 13/11/2026 |
-| #985 | Herramienta en Python con el módulo `os` | 20/11/2026 |
-| #984 | Compilar Linux siguiendo Linux From Scratch | Por confirmar |
-| #983 | Investigación sobre X11, GNOME, KDE y XFCE | 27/11/2026 |
-| #982 | Crear un GIF explicativo | 20/11/2026 |
-| #981 | Script para mostrar características de un archivo | 20/11/2026 |
-| #980 | Juego en Bash | Por confirmar |
+| #987 | Construir un jail/challenge | LISTO |
+| #986 | Menú en Bash con los 18 scripts | LISTO |
+| #985 | Herramienta en Python con el módulo `os` | LISTO|
+| #984 | Compilar Linux siguiendo Linux From Scratch | LISTO |
+| #983 | Investigación sobre X11, GNOME, KDE y XFCE | NO LISTO |
+| #982 | Crear un GIF explicativo | LISTO |
+| #981 | Script para mostrar características de un archivo | LISTO |
+| #980 | Juego en Bash | LISTO |
 
 ## Tarea #987 – Creación de un Jail en Python
 
@@ -386,6 +386,7 @@ Se debe crear una herramienta en Python que permita interactuar con el sistema o
 La actividad consiste en compilar Linux siguiendo la guía de Linux From Scratch.
 
 **Página:** https://www.linuxfromscratch.org/
+<img src="PARCIAL 3/TAREA 984.png" alt="LFS COMPLETADO" width="600">
 
 ### Tarea #983 - Entornos gráficos de Linux
 
@@ -393,7 +394,7 @@ Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
 
 ### Tarea #982 - GIF explicativo
 
-<img src="img/Tutorial animado de variables en Bash.gif" alt="Tutorial Bash" width="600">
+<img src="PARCIAL 3/TAREA 982.gif" alt="Tutorial Bash" width="600">
 
 ### Tarea #981 - Características de un archivo
 
