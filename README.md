@@ -1,12 +1,30 @@
-
 <div align="center">
 
 <pre>
-            _       ___   _   _   _   _  __  __
-           | |     |_ _| | \ | | | | | | \ \/ /
-          | |      | |  |  \| | | | | |  \  /
-          | |___   | |  | |\  | | |_| |  /  \
-           |_____| |___| |_| \_|  \___/  /_/\_\
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⠞⠙⢸⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡾⠁⠀⠀⠀⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡟⠀⠀⠀⠀⠀⢿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⡁⠀⠀⠀⠀⠀⠸⣧⠀⠀⠀⠀⠀⢀⣀⣤⡶⢶⢳
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⠁⠀⠀⠀⠀⠀⠀⣿⣦⡤⠶⠚⠛⠉⠁⠀⠀⢀⡞
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⣠⡟⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⡴⠾⠛⢿⡆⠀⠀⠀⠀⣤⣄⡀⠀⠈⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡼⠋⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⠿⠋⠁⠀⠀⠀⢸⡇⠀⠀⠀⠀⣿⠉⠻⢶⣤⡼⢇⠀⡀⠀⠀⠀⠀⠀⢰⠀⠀⢀⣠⡶⠋⠁⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡿⠃⠀⠀⠀⠀⠀⠀⢸⡇⠀⠀⠀⢠⡇⠀⠀⠀⡉⠁⠯⠔⠁⠀⠀⠀⠀⢀⣿⡷⠞⠛⠉⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡟⠁⠀⠀⠀⠀⠀⠀⠀⢸⣧⡤⠶⠛⠙⣁⠤⠒⢉⡠⠇⠀⠀⠀⠀⠀⠀⠀⣼⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣴⡶⠞⠛⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⣀⡠⠤⠐⠂⠉⣀⠤⠒⠉⠀⠀⠀⠀⠀⠀⠀⠀⢰⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⣠⡴⠞⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣀⣤⠶⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡾⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⣠⣴⠞⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡾⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢸⡋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣤⠀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠘⣧⠤⠤⠤⠤⠤⠤⢄⣀⣀⡀⠀⠛⠋⠀⠀⠀⣸⠇⢰⣀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠹⣦⠀⠀⠀⠀⢀⣠⣷⠀⠀⠉⠑⠢⠄⣀⠘⠋⢠⡾⠀⢀⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⣴⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠈⠳⣶⡶⢶⣯⣿⡟⠀⠀⠀⠀⠀⠀⠈⠑⠢⣄⠀⠀⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠳⠾⢷⣦⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠈⠙⠻⢧⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠢⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢙⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠉⠓⠶⠦⣤⣀⣀⡀⠀⠀⠀⢀⣀⣀⣈⣳⣀⣀⣀⡀⠀⠀⠀⠀⠀⣀⣀⣀⣀⣀⣤⠴⠶⠛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠙⠿⣿⣛⠛⠛⠋⠉⠉⠉⠉⠙⠻⣏⠉⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠳⠶⢤⣄⣀⣀⡀⠀⣈⣷⣤⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 </pre>
 
 # ✦ BITÁCORA ✦
@@ -327,18 +345,21 @@ En esta actividad se trabaja con retos de comandos para practicar el uso de la t
 
 ## Actividades del Parcial 3
 
-| Tarea | Actividad | Entrega |
-|---|---|---|
-| #987 | Construir un jail/challenge | LISTO |
-| #986 | Menú en Bash con los 18 scripts | LISTO |
-| #985 | Herramienta en Python con el módulo `os` | LISTO|
-| #984 | Compilar Linux siguiendo Linux From Scratch | LISTO |
-| #983 | Investigación sobre X11, GNOME, KDE y XFCE | NO LISTO |
-| #982 | Crear un GIF explicativo | LISTO |
-| #981 | Script para mostrar características de un archivo | LISTO |
-| #980 | Juego en Bash | LISTO |
+| Tarea | Actividad | Entrega | Acceso |
+|---|---|---|---|
+| #987 | Construir un jail/challenge | LISTO | [Ver tarea](PARCIAL%203/TAREA%20987.py) |
+| #986 | Menú en Bash con los 18 scripts | LISTO | [Ver tarea](PARCIAL%203/TAREA%20986.sh) |
+| #985 | Herramienta en Python con el módulo `os` | LISTO| [Ver tarea](PARCIAL%203/TAREA%20985.py) |
+| #984 | Compilar Linux siguiendo Linux From Scratch | LISTO | [Ver tarea](PARCIAL%203/TAREA%20984.png) |
+| #983 | Investigación sobre X11, GNOME, KDE y XFCE | LISTO | [Ver tarea](PARCIAL%203/TAREA%20983.md) |
+| #982 | Crear un GIF explicativo | LISTO | [Ver tarea](PARCIAL%203/TAREA%20982.gif) |
+| #981 | Script para mostrar características de un archivo | LISTO | [Ver tarea](PARCIAL%203/TAREA%20981.sh) |
+| #980 | Juego en Bash | LISTO | [Ver tarea](PARCIAL%203/TAREA%20980.sh) |
+| #978 | Ejercicios de la sección O.2 del ABS Guide con menú | LISTO | [Ver tarea](PARCIAL%203/TAREA%20978.py) |
 
 ## Tarea #987 – Creación de un Jail en Python
+
+[![VER TAREA 987](https://img.shields.io/badge/VER_TAREA_987-3776AB?style=for-the-badge)](PARCIAL%203/TAREA%20987.py)
 
 En esta actividad desarrollé un pequeño **Jail Shell utilizando Python**, tomando como referencia el reto explicado por el profesor. El objetivo fue crear una terminal con restricciones que impidieran ejecutar libremente cualquier comando y que obligara a buscar una manera diferente de acceder a un archivo secreto.
 
@@ -375,13 +396,20 @@ FLAG{ENCONTRASTE-LA-BANDERA}
 Con esta actividad practiqué el uso de expresiones regulares en Python, la ejecución de comandos mediante `subprocess`, el manejo de archivos y directorios, y el funcionamiento de los comodines. También comprendí cómo se pueden aplicar restricciones a una terminal para construir un reto básico de tipo CTF.
 ### Tarea #986 - Menú con los 18 scripts
 
+[![VER TAREA 986](https://img.shields.io/badge/VER_TAREA_986-4EAA25?style=for-the-badge)](PARCIAL%203/TAREA%20986.sh)
+[![VER SCRIPTS](https://img.shields.io/badge/VER_SCRIPTS-2563eb?style=for-the-badge)](SCRIPTS%20986/)
+
 [![asciicast](https://asciinema.org/a/CIuqHfYxwh2RShYf.svg)](https://asciinema.org/a/CIuqHfYxwh2RShYf)
 
 ### Tarea #985 - Herramienta en Python
 
+[![VER TAREA 985](https://img.shields.io/badge/VER_TAREA_985-3776AB?style=for-the-badge)](PARCIAL%203/TAREA%20985.py)
+
 Se debe crear una herramienta en Python que permita interactuar con el sistema operativo utilizando el módulo `os`.
 
 ### Tarea #984 - Linux From Scratch
+
+[![VER TAREA 984](https://img.shields.io/badge/VER_TAREA_984-f97316?style=for-the-badge)](PARCIAL%203/TAREA%20984.png)
 
 La actividad consiste en compilar Linux siguiendo la guía de Linux From Scratch.
 
@@ -390,19 +418,39 @@ La actividad consiste en compilar Linux siguiendo la guía de Linux From Scratch
 
 ### Tarea #983 - Entornos gráficos de Linux
 
+[![VER TAREA 983](https://img.shields.io/badge/VER_TAREA_983-9333ea?style=for-the-badge)](PARCIAL%203/TAREA%20983.md)
+
 Investigar sobre X11 y los entornos de escritorio GNOME, KDE y XFCE.
 
 ### Tarea #982 - GIF explicativo
+
+[![VER TAREA 982](https://img.shields.io/badge/VER_TAREA_982-db2777?style=for-the-badge)](PARCIAL%203/TAREA%20982.gif)
 
 <img src="PARCIAL 3/TAREA 982.gif" alt="Tutorial Bash" width="600">
 
 ### Tarea #981 - Características de un archivo
 
+[![VER TAREA 981](https://img.shields.io/badge/VER_TAREA_981-4EAA25?style=for-the-badge)](PARCIAL%203/TAREA%20981.sh)
+
 [![asciicast](https://asciinema.org/a/Yl9DuOSoJZTykC80.svg)](https://asciinema.org/a/Yl9DuOSoJZTykC80)
 
 ### Tarea #980 - Juego en Bash
 
+[![VER TAREA 980](https://img.shields.io/badge/VER_TAREA_980-4EAA25?style=for-the-badge)](PARCIAL%203/TAREA%20980.sh)
+
 Crear un juego utilizando Bash.
+
+---
+
+### Tarea #978 - Ejercicios de la sección O.2
+
+[![VER TAREA 978](https://img.shields.io/badge/VER_TAREA_978-3776AB?style=for-the-badge)](PARCIAL%203/TAREA%20978.py)
+
+La actividad consiste en seleccionar un ejercicio de cada nivel (EASY, INTERMEDIATE y DIFFICULT) de la sección O.2 del *Advanced Bash-Scripting Guide*, programarlos y crear un menú que ejecute cada uno.
+
+**Fecha de entrega:** 30/11/2026, antes de clase.
+
+**PDF:** https://tldp.org/LDP/abs/abs-guide.pdf
 
 ---
 
