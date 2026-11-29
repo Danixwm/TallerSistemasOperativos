@@ -34,7 +34,7 @@ Hardware (GPU, monitor, teclado, ratón)
 
 Un **entorno de escritorio** es un conjunto integrado de programas: gestor de ventanas, paneles, menús, administrador de archivos y herramientas de configuración.
 
-![Diagrama de las capas del entorno gráfico](imagenes/capas.png)
+![Diagrama de las capas del entorno gráfico](PARCIAL3/imagenes/capas.png)
 
 ---
 
@@ -78,7 +78,7 @@ xclock
 
 **Wayland** es el protocolo moderno que está reemplazando a X11. En él, el compositor hace también el trabajo de servidor gráfico. **XWayland** es un servidor X que funciona dentro de una sesión Wayland para seguir ejecutando aplicaciones hechas para X11.
 
-![Arquitectura cliente-servidor de X11](imagenes/x11.png)
+![Arquitectura cliente-servidor de X11](PARCIAL 3/imagenes/x11.png)
 
 ---
 
@@ -97,7 +97,7 @@ xclock
 
 **Desventajas:** consume más recursos que Xfce y varias opciones requieren extensiones.
 
-![Captura del escritorio GNOME](imagenes/gnome.png)
+![Captura del escritorio GNOME](PARCIAL 3/imagenes/gnome.png)
 
 *GNOME en Ubuntu.*
 
@@ -119,7 +119,7 @@ Fuente: [Wikimedia Commons]
 
 **Desventajas:** la cantidad de opciones puede abrumar a quien empieza.
 
-![Captura del escritorio KDE Plasma](imagenes/kde.png)
+![Captura del escritorio KDE Plasma](PARCIAL 3/imagenes/kde.png)
 
 *KDE Plasma 6.0.3 en Fedora Linux 40.*
 
@@ -138,7 +138,7 @@ Fuente: [Wikimedia Commons]
 
 **Desventajas:** apariencia más tradicional, menos efectos y soporte de Wayland todavía incompleto.
 
-![Captura del escritorio Xfce](imagenes/xfce.png)
+![Captura del escritorio Xfce](PARCIAL 3/imagenes/xfce.png)
 
 *Escritorio Xfce.*
 
