@@ -27,8 +27,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 </pre>
 
-# ✦ BITÁCORA ✦
-### SISTEMAS OPERATIVOS
+#  #BITÁCORA - Sistemas Operativos
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&height=50&lines=Jose+Daniel;Sistemas+Operativos;Linux+y+Bash)
 
