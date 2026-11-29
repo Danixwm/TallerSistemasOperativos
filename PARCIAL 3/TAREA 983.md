@@ -34,7 +34,7 @@ Hardware (GPU, monitor, teclado, ratón)
 
 Un **entorno de escritorio** es un conjunto integrado de programas: gestor de ventanas, paneles, menús, administrador de archivos y herramientas de configuración.
 
-![Diagrama de las capas del entorno gráfico](PARCIAL 3/imagenes/capas.png)
+![Diagrama de las capas del entorno gráfico](imagenes/capas.png)
 
 ---
 
