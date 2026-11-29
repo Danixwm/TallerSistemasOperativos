@@ -113,8 +113,6 @@ xclock
 
 </div>
 
-Fuente: [Wikimedia Commons] 
-
 ---
 
 ## 4. KDE Plasma
@@ -130,8 +128,6 @@ Fuente: [Wikimedia Commons]
 **Ventajas:** muy configurable, con muchas funciones integradas.
 
 **Desventajas:** la cantidad de opciones puede abrumar a quien empieza.
-
-![Captura del escritorio KDE Plasma](PARCIAL 3/imagenes/kde.png)
 
 <div align="center">
 
