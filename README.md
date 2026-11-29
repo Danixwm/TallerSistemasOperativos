@@ -295,7 +295,7 @@ También aprendimos sobre los permisos y algunas opciones de seguridad del siste
 
 <div align="center">
 
-<img src="Tryhackme-Windows.jpg" width="650" alt="Windows Fundamentals">
+<img src="TryHackme-Windows.jpg" width="650" alt="Windows Fundamentals">
 
 </div>
 
